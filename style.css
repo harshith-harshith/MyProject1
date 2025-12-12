@@ -1,0 +1,100 @@
+/* =======================
+   General Body Styling
+   ======================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5); /* Stylish gradient */
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* =======================
+   Container
+   ======================= */
+.container {
+    max-width: 700px;
+    width: 100%;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.9); /* Semi-transparent card feel */
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* =======================
+   Page Heading
+   ======================= */
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* =======================
+   Feed Container
+   ======================= */
+#feed {
+    margin-top: 10px;
+}
+
+/* =======================
+   Individual Post Card
+   ======================= */
+.post {
+    background: #ffffff;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.4s, box-shadow 0.4s;
+    position: relative;
+}
+
+/* Highlight top post */
+.post.top {
+    border: 2px solid #ff9800;
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Post Title */
+.post h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.25rem;
+    color: #222;
+}
+
+/* Post Metrics */
+.metrics {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    color: #555;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* =======================
+   Score Bar
+   ======================= */
+.score-bar {
+    height: 8px;
+    background: #ff9800;
+    border-radius: 4px;
+    margin-top: 12px;
+    transition: width 0.5s ease-in-out;
+}
+
+/* =======================
+   Hover Effect on Post
+   ======================= */
+.post:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
